@@ -7,17 +7,17 @@ The primary goal of DGC is to empower users with the ability to make informed de
 
 ## Features
 ### 1. Data Storytelling (Menu.py)
-Displays an overview of the GPU dataset.
-Presents correlation coefficients between GPU attributes.
-Visualizes GPU release year trends.
-Illustrates distribution graphs for key GPU attributes.
-### ## 2. Compare Mode (CompareMode.py)
-Allows users to compare two GPUs side by side.
-Provides visual comparison through group bar graphs.
-Presents detailed statistics for each GPU.
-Enables easy navigation back to the main menu.
+* Displays an overview of the GPU dataset.
+*Presents correlation coefficients between GPU attributes.
+*Visualizes GPU release year trends.
+*Illustrates distribution graphs for key GPU attributes.
+### 2. Compare Mode (CompareMode.py)
+* Allows users to compare two GPUs side by side.
+* Provides visual comparison through group bar graphs.
+* Presents detailed statistics for each GPU.
+* Enables easy navigation back to the main menu.
 ### 3. Detail Mode (DetailMode.py)
-Allows users to explore detailed information about a single GPU.
-Displays comprehensive GPU specifications and statistics.
-Provides visualization of individual GPU attributes.
-Offers a user-friendly interface for data exploration.
+* Allows users to explore detailed information about a single GPU.
+* Displays comprehensive GPU specifications and statistics.
+* Provides visualization of individual GPU attributes.
+* Offers a user-friendly interface for data exploration.
